@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://stories-web.github.io/soul-notes/sitemap.xml
